@@ -1,0 +1,6 @@
+<?xml version:"1.0" >
+<final>
+  <pedido>Por favor: aprobadme</pedido>
+  <exclamacion>Os lo suplico!</exclamacion>
+  <vienebien>Por ahora deberia ser XML valido. Lo dejo asi en este archivo, y en otros le agrego alguito que lo rompa, para que se note que funciona</vienebien>
+</final>

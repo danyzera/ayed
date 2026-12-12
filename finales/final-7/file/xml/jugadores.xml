@@ -1,0 +1,30 @@
+<?xml version="1.0" >
+<plantel>
+  <equipo>Seleccion Argentina</equipo>
+  <jugadores>
+    <jugador>
+      <nombre>Lionel Messi</nombre>
+      <posicion>Delantero</posicion>
+      <dorsal>10</dorsal>
+      <club>Inter Miami</club>
+    </jugador>
+    <jugador>
+      <nombre>Emiliano Martinez</nombre>
+      <posicion>Arquero</posicion>
+      <dorsal>23</dorsal>
+      <club>Aston Villa</club>
+    </jugador>
+    <jugador>
+      <nombre>Rodrigo De Paul</nombre>
+      <posicion>Mediocampista</posicion>
+      <dorsal>7</dorsal>
+      <club>Atletico de Madrid</club>
+    </jugador>
+    <jugador>
+      <nombre>Julian Alvarez</nombre>
+      <posicion>Delantero</posicion>
+      <dorsal>9</dorsal>
+      <club>Atletico de Madrid</club>
+    </jugador>
+  </jugadores>
+</plantel>

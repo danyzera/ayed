@@ -1,0 +1,6 @@
+<?xml version:"1.0" >
+<final>
+  <pedido>Por favor: aprobadme</final>
+  <exclamacion>Os lo suplico!</exclamacion>
+  <mal>En este se cierra algo que no corresponde al ultimo abierto (mecanica LIFO de la pila)</mal>
+</pedido>
