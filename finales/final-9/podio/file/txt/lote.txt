@@ -1,0 +1,34 @@
+Jugador 43 Puerto Rico;1976
+Jugador 18 Alemania;926
+Jugador 16 Twin Peaks;1906
+Jugador 50 Argentina;637
+Jugador 35 Twin Peaks;986
+Jugador 26 Ucrania;957
+Jugador 18 Argentina;1333
+Jugador 22 Argentina;1668
+Jugador 31 Ucrania;1461
+Jugador 36 Alemania;1638
+Jugador 34 Twin Peaks;1042
+Jugador 45 Twin Peaks;1193
+Jugador 26 Brasil;1774
+Jugador 32 Argentina;1299
+Jugador 12 Alemania;1105
+Jugador 46 Argentina;782
+Jugador 14 Argentina;920
+Jugador 21 Puerto Rico;1774
+Jugador 50 Puerto Rico;1774
+Jugador 6 Twin Peaks;1774
+Jugador 7 Brasil;706
+Jugador 46 Brasil;1593
+Jugador 20 Puerto Rico;1419
+Jugador 32 Puerto Rico;1226
+Jugador 25 Alemania;1732
+Jugador 25 Brasil;500
+Jugador 36 Puerto Rico;871
+Jugador 36 Puerto Rico;1732
+Jugador 12 Ucrania;835
+Jugador 21 Twin Peaks;951
+Jugador 1 Puerto Rico;937
+Jugador 37 Alemania;1560
+Jugador 22 Twin Peaks;786
+Jugador 46 Brasil;1906
