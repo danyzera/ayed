@@ -1,0 +1,3 @@
+# Ejercicio
+
+Realizar lo mismo que el parcial de paréntesis, pero esta vez haciendo uso de una pila dinámica sobre una lista simplemente enlazada (una implementación para la simple, y otra para la circular). Además, los resultados de la evaluación de balanceo escribirlos en un archivo de texto, junto con una última línea que indique qué porcentaje de los casos de uso brindados en el lote pasaron la prueba.
